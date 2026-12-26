@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fff0f5 0%, #ffe4e9 50%, #fff5f7 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* ایموجی‌های لاک پخش شده */
+    .emoji {
+      position: absolute;
+      opacity: 0.18;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 50px 40px;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(225, 29, 72, 0.12);
+      backdrop-filter: blur(6px);
+    }
+
+    .main-emoji {
+      font-size: 64px;
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 22px;
+      color: #be123c;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.9;
+      color: #444;
+      margin-bottom: 14px;
+    }
+
+    .last {
+      margin-top: 28px;
+      font-size: 18px;
+      color: #e11d48;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ایموجی‌های پخش شده در پس‌زمینه -->
+  <div class="emoji" style="top: 8%; left: 10%; font-size: 42px;">💅</div>
+  <div class="emoji" style="top: 15%; right: 12%; font-size: 28px;">💅</div>
+  <div class="emoji" style="top: 35%; left: 5%; font-size: 36px;">💅</div>
+  <div class="emoji" style="top: 55%; right: 8%; font-size: 48px;">💅</div>
+  <div class="emoji" style="bottom: 20%; left: 15%; font-size: 32px;">💅</div>
+  <div class="emoji" style="bottom: 12%; right: 18%; font-size: 40px;">💅</div>
+  <div class="emoji" style="top: 70%; left: 40%; font-size: 24px;">💅</div>
+  <div class="emoji" style="top: 25%; left: 70%; font-size: 30px;">💅</div>
+
+  <div class="container">
+    <span class="main-emoji">💅</span>
+    
+    <h1>برای رسیدن به فرمول نهایی، یه کمی زمان لازمه. ⌛</h1>
+    
+    <p>در حال ترکیب مواد اولیه برای رسیدن به یه چی با شاین اطلسی 😁</p>
+    
+    <p>یه چیزی اینجا داره آماده می‌شه 🧪</p>
+    
+    <p class="last">منتظر باش ✨</p>
+  </div>
+
+</body>
+</html>
